@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "147479f3885d0e0f7f42f5ef",
+  "owner": "hhhgjpduk",
+  "repo": "page-cd7b7824822542f42bd8c63a",
+  "title": "WsTk",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "cd7b7824822542f42bd8c63a",
+      "a": "WsTk",
+      "b": "机场官网线路发布页",
+      "entity": "WsTk",
+      "brand": "WsTk",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "3a093b2b29fad7ee595c3d37d1bf15ebf39f0c18f0683b1632ef0b5307804cb5",
+      "content": {
+        "primary_entity": "WsTk",
+        "keyword1": "WsTk",
+        "keyword2": "机场官网线路发布页",
+        "content": {
+          "AI_CLIENTS_INTRO": "按设备系统选用对应的客户端，再导入订阅链接即可连接。",
+          "AI_CLIENTS_TITLE": "客户端适配",
+          "AI_CLOSING_TEXT": "按设备数量与月流量挑好套餐，导入订阅就能开始使用。",
+          "AI_CLOSING_TITLE": "开启加速体验",
+          "AI_DESCRIPTION": "，这份内容围绕 WsTk 的套餐结构与订阅方式展开，帮助不同设备用户快速选到合适的方案。基础版每月 100GB 流量，支持 3 台设备，适合手机与笔记本轻度使用；旗舰版每月 300GB，支持 5 台设备，包含 IPLC 专线节点，游戏与流媒体体验更稳；团队版每月 1000GB，支持 20 台设备，可定制企业路由。按年付均有优惠，年付价格分别为 ¥150、¥350、¥850。",
+          "AI_FAQ_ANSWER_1": "基础版每月 100GB、支持 3 台设备；旗舰版每月 300GB、支持 5 台设备；团队版每月 1000GB、支持 20 台设备。按年付价格更划算，可根据日常用量和设备数选择。",
+          "AI_FAQ_ANSWER_2": "旗舰版包含 IPLC 专线节点并对游戏加速优化，团队版提供 VIP 专属高带宽节点。普通浏览可选基础版，对延迟较敏感的场景建议从旗舰版起步。",
+          "AI_FAQ_ANSWER_3": "在客户端中导入订阅链接即可自动同步节点。不同系统的客户端操作略有差异，请依照对应客户端文档完成导入和更新。",
+          "AI_FAQ_ANSWER_4": "基础版适合手机与笔记本各一台左右的轻度用户，旗舰版适合同时使用多台设备的家庭或个人，团队版适合设备数量较多的多人协作场景。",
+          "AI_FAQ_ANSWER_5": "基础版与旗舰版按年付分别为 ¥150/年、¥350/年，团队版按年付为 ¥850/年。长期使用选择年付可以降低月均成本。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与套餐周期。",
+          "AI_FAQ_QUESTION_1": "WsTk 套餐的流量和设备数量分别是多少？",
+          "AI_FAQ_QUESTION_2": "旗舰版的专线节点适合哪些使用场景？",
+          "AI_FAQ_QUESTION_3": "订阅链接如何导入到客户端？",
+          "AI_FAQ_QUESTION_4": "不同设备数量应该选哪个套餐？",
+          "AI_FAQ_QUESTION_5": "按年付相比按月付有什么差别？",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FEATURES_INTRO": "从套餐选择、设备数量到订阅周期，三点帮你快速了解。",
+          "AI_FEATURES_TITLE": "选择要点",
+          "AI_FEATURE_TEXT_1": "基础版 100GB、旗舰版 300GB、团队版 1000GB，按月度用量选择更合适。",
+          "AI_FEATURE_TEXT_2": "基础版 3 台、旗舰版 5 台、团队版 20 台，按日常连接设备数挑选。",
+          "AI_FEATURE_TEXT_3": "月付灵活、年付优惠，基础版 ¥150/年、旗舰版 ¥350/年、团队版 ¥850/年。",
+          "AI_FEATURE_TITLE_1": "按月流量匹配",
+          "AI_FEATURE_TITLE_2": "按设备数量选择",
+          "AI_FEATURE_TITLE_3": "按订阅周期权衡",
+          "AI_GUIDE_INTRO": "从挑套餐到导入订阅，三步完成配置。",
+          "AI_GUIDE_TITLE": "使用步骤",
+          "AI_HERO_INTRO": "WsTk 提供基础版、旗舰版与团队版三档订阅，覆盖不同流量与设备数量需求。基础版适合轻度使用，旗舰版侧重流媒体与游戏体验，团队版面向多人多设备场景。选择套餐后导入订阅链接，即可在常用客户端上连接。",
+          "AI_HERO_SUBTITLE": "多设备订阅，按需选套餐",
+          "AI_HIGHLIGHT_1": "三档套餐覆盖 100GB 至 1000GB 流量",
+          "AI_HIGHLIGHT_2": "旗舰版支持 IPLC 专线游戏优化",
+          "AI_HIGHLIGHT_3": "年付方案降低月均使用成本",
+          "AI_PLANS_INTRO": "基础版 ¥15/月，旗舰版 ¥35/月，团队版 ¥85/月，按年付分别为 ¥150、¥350、¥850。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "根据日常流量与连接设备数，在基础版、旗舰版和团队版之间选择合适档位。",
+          "AI_STEP_TEXT_2": "查看所使用设备的系统与客户端要求，确认与所选套餐的适配情况。",
+          "AI_STEP_TEXT_3": "依照对应客户端文档导入订阅链接，完成节点更新与连接配置。",
+          "AI_STEP_TITLE_1": "选定套餐",
+          "AI_STEP_TITLE_2": "核对适配要求",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_VISUAL_TITLE": "WsTk 订阅套餐"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "minzhongjob.cn",
+    "host": "minzhongjob.cn"
+  },
+  "file_hashes": {
+    "index.html": "5284d60a9c8ca4b27b4690be71de03d39c041580f2ac29dc2fe62a89f5db7cec",
+    "sitemap.xml": "c7f4096c349bee1df52d0ecde8b6b53b22294ca4aa18e36f64dcf42e287485f8",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "ac9fe521e1241052589722907bc8f159d5843aab2829d2de8982eb4e2192fd81",
+    "robots.txt": "63e510941927975a557d9564d3af207f2a8c0b7029afa559c3622e5c153d308c",
+    "d58e72f39a262b4f3affa794b0f94fe4.txt": "97807694f808186f82b81f4998cd216e9f78d558e2170d7872bc948a166dd464"
+  },
+  "revision": "ceb8c7960774bf079c8f4339731c68e94098fefd275041f5ab0ee88a4d8f8efa"
+}
